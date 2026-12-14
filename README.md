@@ -26,10 +26,10 @@ From the `ZeroRust` umbrella workspace root:
 
 ```powershell
 # Run unit & live Windows automation tests
-cargo test --manifest-path "ZeroDesktop-rs\Cargo.toml" -p zero-desktop-win
+cargo test --manifest-path "zero-desktop-rs\Cargo.toml" -p zero-desktop-win
 
 # Build lean native release binary (~1.6 MB) and deploy to z-vision
-cargo build --profile zext-release --manifest-path "ZeroDesktop-rs\Cargo.toml" -p zvision-host
+cargo build --profile zext-release --manifest-path "zero-desktop-rs\Cargo.toml" -p zvision-host
 Copy-Item -Force "target\zext-release\zvision-host.exe" "$env:USERPROFILE\.z-plugin\z-vision\bin\zvision-host.exe"
 ```
 
